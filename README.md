@@ -1,4 +1,4 @@
-# SuperComp Web 🛒
+# SuperComp Web 🛒 
 
 > Compare grocery prices across **Mercadona, Lidl, Carrefour and Alcampo** and find the cheapest supermarket for your whole shopping list. Built as a **microservices** application with Docker, automated tests and CI/CD. Developed for the Cloud Computing course (Máster en Ingeniería Informática, ETSIIT, Universidad de Granada).
 
@@ -96,8 +96,8 @@ Health checks and `depends_on` conditions make the backend services wait until M
 Requirements: Docker and Docker Compose.
 
 ```bash
-git clone https://github.com/anas-tahi/CC-25-26-AnasTahir.git
-cd CC-25-26-AnasTahir
+git clone https://github.com/anas-tahi/supercomp-web.git
+cd supercomp-web
 
 # Create a .env file in each backend service (see .env.example)
 #   MONGO_URI=mongodb://mongo:27017/supercomp
