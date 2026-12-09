@@ -4,7 +4,7 @@ services:
     env: static
     buildCommand: npm install && npm run build
     staticPublishPath: build
-    repo: https://github.com/anas-tahi/CC-25-26-AnasTahir
+    repo: https://github.com/anas-tahi/supercomp-web
     branch: main
     rootDir: frontend
     region: frankfurt
@@ -14,15 +14,15 @@ services:
     env: node
     buildCommand: npm install
     startCommand: npm start
-    repo: https://github.com/anas-tahi/CC-25-26-AnasTahir
+    repo: https://github.com/anas-tahi/supercomp-web
     branch: main
     rootDir: backend/auth-service
     region: frankfurt
     envVars:
       - key: MONGO_URI
-        value: mongodb+srv://supermerc_user:QWERasdf1622@cluster.pd5bpe8.mongodb.net/supercomp?retryWrites=true&w=majority
+        sync: false
       - key: JWT_SECRET
-        value: supersecret123
+        sync: false
       - key: PORT
         value: 4000
 
@@ -31,13 +31,13 @@ services:
     env: node
     buildCommand: npm install
     startCommand: npm start
-    repo: https://github.com/anas-tahi/CC-25-26-AnasTahir
+    repo: https://github.com/anas-tahi/supercomp-web
     branch: main
     rootDir: backend/product-service
     region: frankfurt
     envVars:
       - key: MONGO_URI
-        value: mongodb+srv://supermerc_user:QWERasdf1622@cluster.pd5bpe8.mongodb.net/supercomp?retryWrites=true&w=majority
+        sync: false
       - key: PORT
         value: 5000
 
@@ -46,12 +46,12 @@ services:
     env: node
     buildCommand: npm install
     startCommand: npm start
-    repo: https://github.com/anas-tahi/CC-25-26-AnasTahir
+    repo: https://github.com/anas-tahi/supercomp-web
     branch: main
     rootDir: backend/comment-service
     region: frankfurt
     envVars:
       - key: MONGO_URI
-        value: mongodb+srv://supermerc_user:QWERasdf1622@cluster.pd5bpe8.mongodb.net/supercomp?retryWrites=true&w=majority
+        sync: false
       - key: PORT
         value: 6060
